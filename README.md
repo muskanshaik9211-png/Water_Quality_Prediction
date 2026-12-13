@@ -21,13 +21,14 @@ The dataset contains 3,276 records and 10 columns, including nine water-quality 
 3. Random Forest
 4. Support Vector Machine (SVM)
 
-## Best Model Results
+## Selected Model Results
 The SVM model achieved:
 - Test Accuracy: 62.20%
 - Balanced Accuracy: 60.14%
 - Macro F1-score: 0.60
 
 Random Forest achieved the highest cross-validation accuracy of 67.1%.
+SVM was selected as the final model because it provided a better balance between the two classes, while Random Forest achieved the highest cross-validation accuracy.
 
 ## Tools and Technologies
 - Python
